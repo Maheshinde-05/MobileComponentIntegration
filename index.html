@@ -2,21 +2,34 @@
   <!DOCTYPE html>
   <html lang="en">
     <head>
-      
+
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Mobile component integration</title>
-      <meta name="description" content="Enables seamless integration of custom designs into a mobile-ready themed app, streamlining development for designers and developers." />
-      <meta name="robots" content="noindex, nofollow" />
+      <title>Mahesh Shinde — Senior Product &amp; UX Designer</title>
+      <meta name="description" content="Mahesh Shinde is a Senior Product &amp; UX Designer with 11+ years of experience designing developer tools, autonomous vehicle systems, and cloud platforms, currently at Amazon Web Services." />
+      <meta name="theme-color" content="#0f0f0f" />
+      <meta property="og:title" content="Mahesh Shinde — Senior Product &amp; UX Designer" />
+      <meta property="og:description" content="Designing clarity into complex systems. 11+ years of UX &amp; product design across cloud, AI, and automotive." />
+      <meta property="og:type" content="website" />
+      <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2306b6d4'/%3E%3Cstop offset='50%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E" />
       <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
+      <script>
+        (function () {
+          try {
+            var stored = localStorage.getItem('theme');
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var dark = stored ? stored === 'dark' : prefersDark;
+            if (dark) document.documentElement.classList.add('dark');
+          } catch (e) {}
+        })();
+      </script>
+
     </head>
 
     <body>
-      
+
       <div id="root"></div>
       <script type="module" src="/src/main.tsx"></script>
-      
+
     </body>
   </html>
-  
